@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Express Railways - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="home-page">
+
+    <header class="header">
+        <div class="logo-container">
+            <img src="logo.png" alt="Logo" class="top-logo">
+            <h1>Express Railways</h1>
+        </div>
+        <nav class="navbar">
+            <a href="#trip-section">Trip Search</a>
+            <a href="#offers-section">Promotions</a>
+            <a href="#footer-section">News & Info</a>
+        </nav>
+    </header>
+
+    <main class="main-container">
+        <div class="sub-nav">
+            <div class="sub-nav-left">
+                <a href="index.html" class="home-link">Home</a>
+            </div>
+
+            <div class="sub-nav-center">
+                <h2 class="sub-nav-title">Express Railways</h2>
+            </div>
+
+            <div class="sub-nav-right">
+                <span class="user-icon">👤</span>
+                <a href="login.html" class="logout-btn">Logout</a>
+            </div>
+        </div>
+
+        <section id="trip-section" class="home-box">
+            <h2>Trip Search Form</h2>
+            <form class="search-form">
+                <div class="input-field">
+                    <label>From:</label>
+                    <input type="text" placeholder="From Station Selection">
+                </div>
+
+                <div class="input-field">
+                    <label>To:</label>
+                    <input type="text" placeholder="To Station Selection">
+                </div>
+
+                <div class="input-field">
+                    <label>Date:</label>
+                    <input type="date">
+                </div>
+
+                <button type="submit" class="search-btn">Search</button>
+            </form>
+        </section>
+
+        <section id="offers-section" class="special-offers">
+            <div class="offer-box">
+                <span>🚂</span> Special Offer
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer-section" class="footer">
+        <div class="social-media">
+            <img src="social-icons.png" alt="Social Media Icons" class="social-image">
+            <p>@Express_Railways</p>
+        </div>
+
+        <div class="footer-center">
+            <h3>Express Railways</h3>
+            <p>2026 - Express Railways</p>
+            <a href="#">Accessibility link ♿️</a>
+        </div>
+
+        <div class="contact-info">
+            <p>📞 Call Us</p>
+            <a href="#" onclick="showCallAlert(event)">+966 50 085 8880</a>
+        </div>
+    </footer>
+
+    <script>
+        function showCallAlert(event) {
+            event.preventDefault();
+            alert("Call Now:\n+966 50 085 8880");
+        }
+    </script>
+</body>
+
+</html>
